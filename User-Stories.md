@@ -16,9 +16,9 @@
 * As a registered and unauthorized user, I want to be able to log in to the website via a log-in form.
   * When I'm on the `/login` page:
     * I would like to be able to enter my email and password on a clearly laid out form.
-    * I would like the website to log me in upon successful completion of the lob-up form.
+    * I would like the website to log me in upon successful completion of the login-up form.
       * So that I can seamlessly access the site's functionality
-  * When I enter invalid data on the log-up form:
+  * When I enter invalid data on the login-up form:
     * I would like the website to inform me of the validations I failed to pass, and repopulate the form with my valid entries (except my password).
       * So that I can try again without needing to refill forms I entered valid data into.
 
@@ -111,13 +111,18 @@
     * I can create a new Photo and add it to my Post.
       * So that the Post can have relevant Photo applied to it.
 
-### Viewing Tags
+### Viewing Photo
 
-* As a logged in user, I want to be able to view a specific tag and its associated questions.
-  * When I'm on the `/tags/:id` page:
-    * I can view the tag, as well as the associated questions, ordered by newest.
-      * So that I can read and interact with the questions related to that tag.
+* As a logged in user, I want to be able to view a specific Photos from a Post.
+  * When I'm on the `/:id` page:
+    * I can view the content of the Photo, as well as the associated Post.
+      * So that I can read and interact with the Photo and Posts.
 
+### Delete Photo
+
+* As a logged in user, I want to be able to delete a Photo off of a Post.
+  * When I'm on the `/:id` page:
+    * I can view the Photo and remove it from the Post.
 
 ## Likes
 
